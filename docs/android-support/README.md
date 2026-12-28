@@ -1,6 +1,6 @@
 # Android 库支持信息
 
-生成时间：2026-12-21 08:34 UTC
+生成时间：2026-12-28 09:29 UTC
 
 全量扫描三个包仓库的元数据，不执行配方、不编译。**本报告不等于编译通过清单。**
 
@@ -12,9 +12,9 @@
 
 | 包管理器 | 扫描条目 | 元数据允许 | 检出 Android 信号 | 待验证 | 元数据排除 | 上游快照 |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [vcpkg](vcpkg.md) | 2947 | 2526 | 0 | 22 | 399 | [5e414067b97f](https://github.com/microsoft/vcpkg/tree/5e414067b97f3bf65f33057b407bc51e56abf413) |
-| [conan](conan.md) | 2039 | 0 | 119 | 1920 | 0 | [1eef390d2560](https://github.com/conan-io/conan-center-index/tree/1eef390d2560b2bca4016b430415d213e0a6567c) |
-| [xmake](xmake.md) | 2051 | 0 | 389 | 1662 | 0 | [9d4139688709](https://github.com/xmake-io/xmake-repo/tree/9d41396887095bcf502e5d58b14e19c553622b58) |
+| [vcpkg](vcpkg.md) | 2954 | 2529 | 0 | 23 | 402 | [66627352a6f9](https://github.com/microsoft/vcpkg/tree/66627352a6f9913c1e29d5776c1df82d8730e824) |
+| [conan](conan.md) | 2042 | 0 | 119 | 1923 | 0 | [dd23ec625f2c](https://github.com/conan-io/conan-center-index/tree/dd23ec625f2c17cb3a2d44bb3392b7dc805a7e32) |
+| [xmake](xmake.md) | 2056 | 0 | 391 | 1665 | 0 | [581038f8f85b](https://github.com/xmake-io/xmake-repo/tree/581038f8f85bb64aee163cfe8977958a3bcf6ebe) |
 
 ## 实际编译结果
 
